@@ -16,7 +16,7 @@ export const projects: Project[] = [
       "Interactive digital twin and control room simulator for a smart factory material-handling system. Simulates real-time AGV fleet routing, mission dispatching, workstation inventory buffers, interactive fault injection, and incident replay.",
     tags: ["Digital Twin", "AGV Fleet Control", "Industry 4.0", "React", "Simulation"],
     image: "/images/flowfloor-twinworks.png",
-    demoUrl: "https://flowfloor-twinworks.lovable.app",
+    demoUrl: "https://agvsim.lovable.app",
   },
   {
     id: "mazesim",
